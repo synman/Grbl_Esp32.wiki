@@ -14,7 +14,7 @@ It uses a 3 step homing process to square. It first moves both motors towards th
 
 #### Switches. 
 
-You only define one I/O pin for the 2 switches. Wire them, so that each switch can be read by Grbl_ESP32 independently. See the [section on switches](https://github.com/bdring/Grbl_Esp32/wiki/Setting-Up-Limit-Homing-Switch) for help with that.
+You only define one I/O pin for the 2 switches. Wire them, so that each switch can be read by Grbl_ESP32 independently. See the [section on switches](https://github.com/synman/Grbl_Esp32/wiki/Setting-Up-Limit-Homing-Switch) for help with that.
 
 With the default, normally open (N.O.) switches, you would wire (2) parallel switch circuits. 
 

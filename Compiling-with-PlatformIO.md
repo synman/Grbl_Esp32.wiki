@@ -34,12 +34,12 @@ If you already have git on your machine, VSCode will use the existing installati
 
 ## 2. VSCode
 Install [Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=platformio.platformio-ide) by following the [documentation](https://docs.platformio.org/en/latest/integration/ide/vscode.html). A fresh installation of VSCode, here in Windows, looks like this.</p>
-<img src="https://github.com/bdring/Grbl_Esp32/wiki/images/VSCode.png" width="75%">
+<img src="https://github.com/synman/Grbl_Esp32/wiki/images/VSCode.png" width="75%">
 
 ## 3. PlatformIO extension
 Open the VSCode extensions tab by clicking the "gear" icon at the bottom left corner and choosing Extensions.  In the "Search Extension in Marketplace" box at the top, type "platformio", choose the "PlatformIO IDE" extension, then install it with the blue "Install" button.
 
-<img src="https://github.com/bdring/Grbl_Esp32/wiki/images/PlatformIO.png" width="75%">
+<img src="https://github.com/synman/Grbl_Esp32/wiki/images/PlatformIO.png" width="75%">
 
 ## 4. GitLens extension (optional)
 The **GitLens** extension offers code comparison and the whole functionality of git for VSCode. This is particularly useful for developers who need to look in detail at how the code has changed over time.  Search for "GitLens" in the Extensions manager, as above, and install it. See picture below.
@@ -49,7 +49,7 @@ Most of the Grbl_Esp32 source code is written in C/C++.  There are various diffe
 
 ## 6. Final overview of installed extensions
 
-<img src="https://github.com/bdring/Grbl_Esp32/wiki/images/OtherExtensions.png" width="75%">
+<img src="https://github.com/synman/Grbl_Esp32/wiki/images/OtherExtensions.png" width="75%">
 
 At this point, the installation is finished.  The next step is project setup.
 
@@ -61,19 +61,19 @@ If you already have the Grbl_Esp32 source code on your computer, just go to File
 
 If you do not already have the source code, you can get it directly from within VSCode.  In the VSCode sidebar, click on the "alien" icon for PlatformIO to bring up the "PLATFORMIO: QUICK ACCESS" panel, then select Clone Git Project.
 
-<img src="https://github.com/bdring/Grbl_Esp32/wiki/images/PIO_Git_Clone.png" width="50%">
+<img src="https://github.com/synman/Grbl_Esp32/wiki/images/PIO_Git_Clone.png" width="50%">
 
-At the top, you will then see a box that says "Provide repository URL or pick a repository source".  Paste https://github.com/bdring/Grbl_Esp32 in that box and click on the Clone from URL ... line that appears below it. 
+At the top, you will then see a box that says "Provide repository URL or pick a repository source".  Paste https://github.com/synman/Grbl_Esp32 in that box and click on the Clone from URL ... line that appears below it. 
 
-<img src="https://github.com/bdring/Grbl_Esp32/wiki/images/CloneURL.png" width="75%">
+<img src="https://github.com/synman/Grbl_Esp32/wiki/images/CloneURL.png" width="75%">
 
 That will bring up a file selector dialog where you can choose the directory that will contain the new "Grbl_Esp32" subdirectory.  Then you will see
  
-<img src="https://github.com/bdring/Grbl_Esp32/wiki/images/CloneProgress.png" width="50%">
+<img src="https://github.com/synman/Grbl_Esp32/wiki/images/CloneProgress.png" width="50%">
 
 then
 
-<img src="https://github.com/bdring/Grbl_Esp32/wiki/images/OpenRepository.png" width="50%">
+<img src="https://github.com/synman/Grbl_Esp32/wiki/images/OpenRepository.png" width="50%">
 
 Click Open and VSCode will connect to the Grbl_Esp32 source code.
 
@@ -82,17 +82,17 @@ Each CNC machine requires some specific machine setup. Grbl_ESP32 defaults to a 
 
 The file **Grbl_Esp32/src/Machine.h** contains the line `#include "src/Machines/test_drive.h"`. It selects the "test_drive" machine - a virtual 3-axis machine that you can safely play with on an ESP32 dev module by itself or attached to any hardware. It does not actually change the state of any pins, so it is safe to use without worrying about floating input pins or shorted output pins.
 
-To use with actual hardware, you must use one of the existing machine definition file in the Grbl_Esp32/src/Machines/ subdirectory, or create your own. For example the Grbl_ESP32 Development Board uses the file Machines/3axis_v4.h. If your hardware does not match one of the predefined machines, you can make your own file, perhaps using one of the predefined ones as a starting point. See this [wiki page](https://github.com/bdring/Grbl_Esp32/wiki/Setting-Up-the-I-O-Pins). In Machine.h, #include your file instead of Machines/test_drive.h.
+To use with actual hardware, you must use one of the existing machine definition file in the Grbl_Esp32/src/Machines/ subdirectory, or create your own. For example the Grbl_ESP32 Development Board uses the file Machines/3axis_v4.h. If your hardware does not match one of the predefined machines, you can make your own file, perhaps using one of the predefined ones as a starting point. See this [wiki page](https://github.com/synman/Grbl_Esp32/wiki/Setting-Up-the-I-O-Pins). In Machine.h, #include your file instead of Machines/test_drive.h.
 
 You can use VSCode to edit the file as shown
 
-<img src="https://github.com/bdring/Grbl_Esp32/wiki/images/EditingMachine.png" width="75%">
+<img src="https://github.com/synman/Grbl_Esp32/wiki/images/EditingMachine.png" width="75%">
 
 # How to compile Grbl_Esp32 (USB, over the air, Web UI)
 
 The VSCode PlatformIO extension adds some icons to the status bar at the bottom of the window
 
-<img src="https://github.com/bdring/Grbl_Esp32/wiki/images/PlatformIOIcons.png" width="75%">
+<img src="https://github.com/synman/Grbl_Esp32/wiki/images/PlatformIOIcons.png" width="75%">
 
 You can hover the mouse over an icon to verify what it does.
 
@@ -100,7 +100,7 @@ The "check mark" icon compiles ("builds") the firmware from source but does not 
 
 The "right arrow" icon compiles and then, if successful, uploads to the ESP32 module.  This is the one that you will use most frequently.
 
-<img src="https://github.com/bdring/Grbl_Esp32/wiki/images/PlatformIO-Build.png" width="75%">
+<img src="https://github.com/synman/Grbl_Esp32/wiki/images/PlatformIO-Build.png" width="75%">
 
 The "trash can" icon perform a "clean" step.  In most cases, PlatformIO can detect when a source file has changed, and will only recompile the changed files, thus speeding up the process for subsequent recompiles after you make small changes.  In a few situations - particularly when you make changes in the Custom/ folder - the change detection does not work, so you have to force PlatformIO to recompile everything.  That is what "clean" is for - it discards all of the previous compilation results so the compilation process starts from a clean slate and compiles everything.
 
@@ -126,7 +126,7 @@ Remember, this basic procedure is related to the chip, not the board. In other w
 <img src="https://cdn.tindiemedia.com/images/resize/9qjItWZzKMC55M--S2gzUgs3BY0=/p/full-fit-in/1200x800/i/05128/products/2018-10-07T20%3A50%3A44.596Z-20181007_153758.jpg?1606306133" width="75%">
 
 * Your own board
-<img src="https://github.com/bdring/Grbl_Esp32/wiki/images/ESP32BoardJens.jpg" width="75%">
+<img src="https://github.com/synman/Grbl_Esp32/wiki/images/ESP32BoardJens.jpg" width="75%">
 
 ### Hints
 * some ESP32 boards require to press the EN button to initiate programming. This could be compensated by adding a [capacitor](https://randomnerdtutorials.com/solved-failed-to-connect-to-esp32-timed-out-waiting-for-packet-header/)
@@ -166,17 +166,17 @@ Uploading: [============================================================] 100% D
 13:31:36 [INFO]: Success
 ```
 ## Upload via ESP32 Web UI
-Once the ESP32 Web UI is working, you can also upload the generated **firmware.bin** file [via Web UI](https://github.com/bdring/Grbl_Esp32/wiki/ESP3D-Web-UI-for-Grbl_ESP32#ota-over-the-air-firmware-uploads).
+Once the ESP32 Web UI is working, you can also upload the generated **firmware.bin** file [via Web UI](https://github.com/synman/Grbl_Esp32/wiki/ESP3D-Web-UI-for-Grbl_ESP32#ota-over-the-air-firmware-uploads).
 
-<img src="https://github.com/bdring/Grbl_Esp32/wiki/images/WindowsExplorerFirmware.png" width="75%">
+<img src="https://github.com/synman/Grbl_Esp32/wiki/images/WindowsExplorerFirmware.png" width="75%">
 
 ### Hints
-* Potentially adjust your PCs firewall to allow incoming traffic ([issue](https://github.com/bdring/Grbl_Esp32/issues/767))
-* Test the ESP32 connectivity. The expected result, e.g. by connecting via USB cooenction looks like [this](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-the-firmware#startup-info)
+* Potentially adjust your PCs firewall to allow incoming traffic ([issue](https://github.com/synman/Grbl_Esp32/issues/767))
+* Test the ESP32 connectivity. The expected result, e.g. by connecting via USB cooenction looks like [this](https://github.com/synman/Grbl_Esp32/wiki/Compiling-the-firmware#startup-info)
 * Could be helpful to archive a well working firmware.bin file, together with a working repository, as a backup. Just in case s.th. is getting weird and you need get back to a recently defined starting point
 
 # Where to go from here
-* [Grbl_Esp32 wiki](https://github.com/bdring/Grbl_Esp32/wiki)
+* [Grbl_Esp32 wiki](https://github.com/synman/Grbl_Esp32/wiki)
 
 # Common FAQ
 * the **main** branch is the stable environment, which you´ll see when opening the GitHub website. There are other branches like **devt** or ones to try specific features.

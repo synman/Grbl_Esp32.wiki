@@ -25,7 +25,7 @@ The drivers must be in **StallGuard** mode during homing. Make sure you have  th
 
 ## Testing and Tuning
 
-Turn on the display of StallGuard data with **$Report/StallGuard=X**. This will cause StallGuard data to be output to the [USB/Serial](https://github.com/bdring/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage) port. It must use the serial port for best speed and timing of the data. The data will look like this. These are 4 readings directly before a stall was detected. Note: Only use this reporting when tuning. Turn off the reporting when running normal gcode.
+Turn on the display of StallGuard data with **$Report/StallGuard=X**. This will cause StallGuard data to be output to the [USB/Serial](https://github.com/synman/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage) port. It must use the serial port for best speed and timing of the data. The data will look like this. These are 4 readings directly before a stall was detected. Note: Only use this reporting when tuning. Turn off the reporting when running normal gcode.
 
 ```
 [MSG:X  Axis SG_Val: 0168   Rate: 00400 mm/min SG_Setting:16]

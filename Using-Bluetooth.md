@@ -5,7 +5,7 @@
 The [ESP...] commands work on any interface (Serial, Bluetooth, Wifi, WebUI, etc), but you will only see startup info on the serial port because the others will not have started yet.
 
 - Make sure **#define ENABLE_BLUETOOTH** is not commented out in **config.h**. (The default is correct)
-- Use a USB serial port terminal to set the Bluetooth name using the **$Bluetooth/Name=< Bluetooth name>**. [See this doc](https://github.com/bdring/Grbl_Esp32/blob/master/doc/Commands.txt) on how to use [ESP...] commands. I don't know all the Bluetooth naming rules, so keep the name short and simple. There is no capability to use a password yet. Example: **$Bluetooth/Name=ESP32_BT**. This would set the Bluetooth name to "ESP32_BT".
+- Use a USB serial port terminal to set the Bluetooth name using the **$Bluetooth/Name=< Bluetooth name>**. [See this doc](https://github.com/synman/Grbl_Esp32/blob/master/doc/Commands.txt) on how to use [ESP...] commands. I don't know all the Bluetooth naming rules, so keep the name short and simple. There is no capability to use a password yet. Example: **$Bluetooth/Name=ESP32_BT**. This would set the Bluetooth name to "ESP32_BT".
 - Put the radio mode into Bluetooth mode with the **$Radio/mode=BT**. The ESP32 uses the same hardware for Wifi and Bluetooth, so only one can be used at a time.
 - A reboot is required to change radio modes.  Reboot the ESP32 to turn on Bluetooth with that name. You can reboot by power cycling, pushing the reset button on the ESP32 module or sending the **$System/Control=Restart** command.
 - Bluetooth is setup as a serial Bluetooth. This means when you pair it with a device, it will look like a serial port. This allow backward compatibility with existing serial port senders, like Universal GCode Sender

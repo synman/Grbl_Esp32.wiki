@@ -27,7 +27,7 @@ Connect to the network created by Grbl_ESP32 per above. Load the WebUI. Click on
 
 ## Method #2: Using a serial terminal
 
-You can use [Settings](https://github.com/bdring/Grbl_Esp32/wiki/Settings) to change the network settings. This is handy if you cannot connect and open the WebUI. [The network commands are documented here](https://github.com/bdring/Grbl_Esp32/wiki/Settings#webui-settings).
+You can use [Settings](https://github.com/synman/Grbl_Esp32/wiki/Settings) to change the network settings. This is handy if you cannot connect and open the WebUI. [The network commands are documented here](https://github.com/synman/Grbl_Esp32/wiki/Settings#webui-settings).
 
 Note: If you have authentication enabled, you will need to supply a password. These examples assume it is off.
 
@@ -56,7 +56,7 @@ Now reboot the system.
 
 ### Determining Current Settings
 
-Here are some methods to determine your current [settings](https://github.com/bdring/Grbl_Esp32/wiki/Settings) via the [USB/Serial port](https://github.com/bdring/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage). It will not tell you any passwords. If you loose the password, you will need to reset the settings with **$RST=$** or reload the firmware. 
+Here are some methods to determine your current [settings](https://github.com/synman/Grbl_Esp32/wiki/Settings) via the [USB/Serial port](https://github.com/synman/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage). It will not tell you any passwords. If you loose the password, you will need to reset the settings with **$RST=$** or reload the firmware. 
 
 - **$I** This will list the basic connection information
 - **$System/Stats** This list Wifi stuff as well as a lot of system information 

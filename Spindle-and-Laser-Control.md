@@ -29,7 +29,7 @@ You typically need to define these (3) things in your machine definition file.
 
 ## RC ESC (Electronic Speed control) Spindles
 
-[See this Wiki page](https://github.com/bdring/Grbl_Esp32/wiki/BESC-Spindle-Feature).
+[See this Wiki page](https://github.com/synman/Grbl_Esp32/wiki/BESC-Spindle-Feature).
 
 ## On/Off Control
 

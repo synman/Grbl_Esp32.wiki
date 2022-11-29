@@ -55,7 +55,7 @@ After connecting, click the reset button to sync Grbl_ESP32 and CNCJS
 
 ## Chilipeppr
 
-<img src="https://github.com/bdring/Grbl_Esp32/wiki/images/chilipeppr.jpg" width="800">
+<img src="https://github.com/synman/Grbl_Esp32/wiki/images/chilipeppr.jpg" width="800">
 
 - [Website](http://chilipeppr.com/jpadie)
 

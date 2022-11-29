@@ -30,7 +30,7 @@ I strongly suggest getting a servo tester. One with a knob and a digital readout
 
 ### Adding the Feature 
 
-[See this section of the spindles page](https://github.com/bdring/Grbl_Esp32/wiki/Spindle-Types#spindle_type_besc)
+[See this section of the spindles page](https://github.com/synman/Grbl_Esp32/wiki/Spindle-Types#spindle_type_besc)
 
 ### ESC Wiring
 

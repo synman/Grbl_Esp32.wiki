@@ -2,7 +2,7 @@
 
 ### Checking Switch Status.
 
-The active/inactive status of all switches can be checked with the "?" command. [Use a serial port monitor](https://github.com/bdring/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage) to send the command. The status will look something like this...
+The active/inactive status of all switches can be checked with the "?" command. [Use a serial port monitor](https://github.com/synman/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage) to send the command. The status will look something like this...
 
 ```Boo
 <Run|MPos:351.154,0.000,-135.983,10.477|FS:1200,0|Pn:X>
@@ -33,7 +33,7 @@ Note: a few I/O pins (34 through 39) require external pull ups (or down) resisto
 
 ### Homing
 
-Homing is controlled by a lot of settings. Don't expect a home all (**$H**) to work as soon as you hook up the motors. If you reduce the homing and switch features, you are more likely to have success and understand any problems. You can add features after basic homing works. Use a [standard serial port](https://github.com/bdring/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage) rather than a gcode sender if you can.
+Homing is controlled by a lot of settings. Don't expect a home all (**$H**) to work as soon as you hook up the motors. If you reduce the homing and switch features, you are more likely to have success and understand any problems. You can add features after basic homing works. Use a [standard serial port](https://github.com/synman/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage) rather than a gcode sender if you can.
 
 Here is how the basic homing cycle works. It first looks at the state of the switch. If the switch is not active it starts moving towards the switch. If the switch is active, it assumes it is touching the switch and it will attempt to pull off the switch (opposite off the intended homing direction). If it still has not de-activated the switch after the full pull off, it issues an  alarm 8: (Homing Fail Pulloff). If the switch was not active at the beginning the machine will move towards the switch until it touches. It then backs off to clear the switch and does a second approach and back off at a slower speed.
 

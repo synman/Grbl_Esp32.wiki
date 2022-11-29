@@ -25,7 +25,7 @@
  * [M6](http://linuxcnc.org/docs/html/gcode/m-code.html#mcode:m6) Tool changing
  * [M7 , M8, M9](http://www.linuxcnc.org/docs/html/gcode/m-code.html#mcode:m7-m8-m9): Coolant Control
  * M56 : Parking Motion Override Control
- * [M62, M63, M64, M65](http://www.linuxcnc.org/docs/html/gcode/m-code.html#mcode:m62-m65) Digital Output Control ([Grbl_ESP32 wiki](https://github.com/bdring/Grbl_Esp32/wiki/M62,-M63,-M64,-M65-&-M67-User-I-O-Commands))
+ * [M62, M63, M64, M65](http://www.linuxcnc.org/docs/html/gcode/m-code.html#mcode:m62-m65) Digital Output Control ([Grbl_ESP32 wiki](https://github.com/synman/Grbl_Esp32/wiki/M62,-M63,-M64,-M65-&-M67-User-I-O-Commands))
  * [M67](http://linuxcnc.org/docs/html/gcode/m-code.html#mcode:m67) Analog Pin Control
 
 ### Comments

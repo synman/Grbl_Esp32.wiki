@@ -4,12 +4,12 @@ The servo axis feature allows you to use a hobby servo as an axis that is fully 
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2019/02/20190219_095155.jpg" width="500">
 
-**Note:** If you have a simpler use for a servo, the [M67 & M68, analog output commands](https://github.com/bdring/Grbl_Esp32/wiki/M62,-M63,-M64,-M65-&-M67-User-I-O-Commands) can quickly send a servo to a position.
+**Note:** If you have a simpler use for a servo, the [M67 & M68, analog output commands](https://github.com/synman/Grbl_Esp32/wiki/M62,-M63,-M64,-M65-&-M67-User-I-O-Commands) can quickly send a servo to a position.
 
 
 ## Setup
 
-In your machine definition file you need to define the I/O pins you want to use for the PWM and the  millimeter range you want to map to the servo [range](https://github.com/bdring/Grbl_Esp32/wiki/Machine-Space-and-Homing). An example is shown below.  Follow the same format for each axis you want. **Note:** the Z axis is used in all examples, but you can use this feature for any axis.
+In your machine definition file you need to define the I/O pins you want to use for the PWM and the  millimeter range you want to map to the servo [range](https://github.com/synman/Grbl_Esp32/wiki/Machine-Space-and-Homing). An example is shown below.  Follow the same format for each axis you want. **Note:** the Z axis is used in all examples, but you can use this feature for any axis.
 
 ```
         // Required
@@ -47,7 +47,7 @@ It is a little trickier to tune the max speed and acceleration than a stepper mo
 
 The servos will tightly hold position just like stepper motors. If you try to turn them by hand they will fight you. This can be also disabled like the stepper motors. 
 
-When motors disable due to the [$Stepper/IdleTime](https://github.com/bdring/Grbl_Esp32/wiki/Settings#stepperidletime-or-1---step-idle-delay-milliseconds) setting or other reasons, the PWM signal will be turned off. Most servos will not hold position in this mode and can be moved by had. When they are enabled, the PWM will be set to the current axis position. If you manually moved the servo, you will see a quick move to the correct position.
+When motors disable due to the [$Stepper/IdleTime](https://github.com/synman/Grbl_Esp32/wiki/Settings#stepperidletime-or-1---step-idle-delay-milliseconds) setting or other reasons, the PWM signal will be turned off. Most servos will not hold position in this mode and can be moved by had. When they are enabled, the PWM will be set to the current axis position. If you manually moved the servo, you will see a quick move to the correct position.
 
 ### Important Things to Consider
 

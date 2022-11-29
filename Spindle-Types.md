@@ -76,7 +76,7 @@ A laser is basically a PWM spindle with a few extra features. You want it to tur
 * Required `#define LASER_OUTPUT_PIN GPIO_NUM_nn` where nn is the pin number. 
 * Optional `#define LASER_ENABLE_PIN GPIO_NUM_nn` If you want an enable signal.
 * Most PWM Settings also apply
-* **$GCode/LaserMode** Set $GCode/LaserMode=1 for [laser mode](https://github.com/bdring/Grbl_Esp32/wiki/Laser-Mode)
+* **$GCode/LaserMode** Set $GCode/LaserMode=1 for [laser mode](https://github.com/synman/Grbl_Esp32/wiki/Laser-Mode)
 * **$Laser/FullPower=nnnn**. This sets the full power number used for the PWM. $Laser/FullPower=100 means your power range is 0-100.  
 
 ### SpindleType::DAC
@@ -151,7 +151,7 @@ You also need to make sure the VFD is setup correctly. Set the registers as foll
 
 This is a RC type brushless DC speed controller. It uses a special PWM signal to control the speed of a motor. The motors are very strong, and low cost. The actual speed might not be very accurate though.
 
-[See this page for more details](https://github.com/bdring/Grbl_Esp32/wiki/BESC-Spindle-Feature)
+[See this page for more details](https://github.com/synman/Grbl_Esp32/wiki/BESC-Spindle-Feature)
 
 Example machine definition 
 

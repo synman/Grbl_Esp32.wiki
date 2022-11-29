@@ -1,4 +1,4 @@
-Here is a list of things that are considered likely to make it into the firmware. If you would like to work on anything here, please let us know on the Slack channel (request an invite, if needed). If you think something should be added to this list, please suggest it on Slack or start a new [issue](https://github.com/bdring/Grbl_Esp32/issues).
+Here is a list of things that are considered likely to make it into the firmware. If you would like to work on anything here, please let us know on the Slack channel (request an invite, if needed). If you think something should be added to this list, please suggest it on Slack or start a new [issue](https://github.com/synman/Grbl_Esp32/issues).
 
 ## <a name="donation"></a>Donation
 
@@ -26,7 +26,7 @@ This project requires a lot of work and often expensive items for testing. Pleas
 
 ## WebUI (Wifi)
  - Add tool tips to buttons
- - Add gcode viewer. [Specification](https://github.com/bdring/Grbl_Esp32/wiki/Basic-GCode-Visualizer-Specification)
+ - Add gcode viewer. [Specification](https://github.com/synman/Grbl_Esp32/wiki/Basic-GCode-Visualizer-Specification)
 
 ## Display
  - Add support for a simple I2C display

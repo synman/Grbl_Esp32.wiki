@@ -2,11 +2,11 @@
 
 If you have a machine that needs some special features there are some hooks in Grbl_ESP32 that can call custom functions for your machine. You need to write these functions. The Atari 1020 machine is a good example. See that for reference (atari_1020.h & atari_1020.cpp) in the existing source code files.
 
-**Note:** If you are using a machine definition that includes files from the **Custom** folder. You must compile using [PlatformIO](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-with-PlatformIO).
+**Note:** If you are using a machine definition that includes files from the **Custom** folder. You must compile using [PlatformIO](https://github.com/synman/Grbl_Esp32/wiki/Compiling-with-PlatformIO).
 
 ## Code Files
 
-You should create a custom .h and .cpp file for your machine, like atari_1020.h and atari_1020.cpp. Put the .h file in the [Machines folder](https://github.com/bdring/Grbl_Esp32/tree/main/Grbl_Esp32/src/Machines) and the .cpp file in the [Custom folder](https://github.com/bdring/Grbl_Esp32/tree/main/Grbl_Esp32/Custom). Inside your cpu_map definition in cpu_map.h place an include like #include "atari_1020.h". Try to do everything using those 2 files only.  
+You should create a custom .h and .cpp file for your machine, like atari_1020.h and atari_1020.cpp. Put the .h file in the [Machines folder](https://github.com/synman/Grbl_Esp32/tree/main/Grbl_Esp32/src/Machines) and the .cpp file in the [Custom folder](https://github.com/synman/Grbl_Esp32/tree/main/Grbl_Esp32/Custom). Inside your cpu_map definition in cpu_map.h place an include like #include "atari_1020.h". Try to do everything using those 2 files only.  
 
 ## Machine Initialization
 

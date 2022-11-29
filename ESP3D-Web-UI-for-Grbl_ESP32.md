@@ -28,7 +28,7 @@ The ESP3d-WEBUI project represents quite a contribution to the open source CNC w
 
 ### Setup
 
-First, [read these instructions to compile and upload the firmware](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-the-firmware).
+First, [read these instructions to compile and upload the firmware](https://github.com/synman/Grbl_Esp32/wiki/Compiling-the-firmware).
 
 The default options in config.h are fine for the WebUI. You may want to enable authentication by uncommenting #define ENABLE_AUTHENTICATION if you are on a public WiFi.
 
@@ -44,7 +44,7 @@ At startup the ESP32 will try to connect to the WiFi network it was connected to
 
 On your first connection, you will be prompted to load the data file that contains the WebUI. The file is **Grbl_Esp32/data/index.html.gz** in the directory tree that you used for compiling the firmware. Use the **Choose Files** button to select that file, then click the **Upload button**. Once the file has loaded, refresh your browser.
 
-If something goes wrong and the WebUI is not visible after refreshing, refer to [how to recover from WebUI upload problems](https://github.com/bdring/Grbl_Esp32/wiki/FAQ#trying-to-access-webui-crashes-esp32)
+If something goes wrong and the WebUI is not visible after refreshing, refer to [how to recover from WebUI upload problems](https://github.com/synman/Grbl_Esp32/wiki/FAQ#trying-to-access-webui-crashes-esp32)
 
 #### Users
 
@@ -82,7 +82,7 @@ The DROs (Digital Read out) are the axis values below the jog graphic. These dis
 
 Select the axis you want to control in the drop down list and the controls that are nomally for Z will change to the new axis.
 
-<img src="https://github.com/bdring/Grbl_Esp32/wiki/images/webui_control_abc.png" width="400">
+<img src="https://github.com/synman/Grbl_Esp32/wiki/images/webui_control_abc.png" width="400">
 
 ##### Macros
 

@@ -2,13 +2,13 @@
 
 ### Why does the compiler say the code is too large to fit? 
 
-**TLDR:** It fits. [Change your partition](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-the-firmware)!
+**TLDR:** It fits. [Change your partition](https://github.com/synman/Grbl_Esp32/wiki/Compiling-the-firmware)!
 
-**Long Answer:** The default firmware tries to compile a lot of large features. The big features are Bluetooth, Wifi and OTA (over the air) firmware updates. OTA updates copy the new firmware into memory, verify it, then overwrite the old firmware. It needs space for (2) copies of the firmware. Unlike basic Arduinos, the ESP32 allows you to partition the memory for different sizes of firmware, EEPROM sizes, OTA, etc. [See this page for what to do](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-the-firmware).
+**Long Answer:** The default firmware tries to compile a lot of large features. The big features are Bluetooth, Wifi and OTA (over the air) firmware updates. OTA updates copy the new firmware into memory, verify it, then overwrite the old firmware. It needs space for (2) copies of the firmware. Unlike basic Arduinos, the ESP32 allows you to partition the memory for different sizes of firmware, EEPROM sizes, OTA, etc. [See this page for what to do](https://github.com/synman/Grbl_Esp32/wiki/Compiling-the-firmware).
 
 ### Why do I get this error (or similar) when compiling "'class SSDPClass' has no member named 'end'"?
 
-This error is due to improper installation of required libraries. See the [Copy Libraries](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-the-firmware) section of the Compiling the Firmware Wiki page.
+This error is due to improper installation of required libraries. See the [Copy Libraries](https://github.com/synman/Grbl_Esp32/wiki/Compiling-the-firmware) section of the Compiling the Firmware Wiki page.
 
 ### Why do I see this error "E (4380) SPIFFS: mount failed, -10025" (or other numbers)?
 
@@ -22,7 +22,7 @@ Some ESP32 dev modules use a different flash memory type. You may need to set th
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/07/qio_dio.png" width="350">
 
-If you are using PlatformIO, you can change a line in your [platformio.ini](https://github.com/bdring/Grbl_Esp32/blob/master/platformio.ini) file from...
+If you are using PlatformIO, you can change a line in your [platformio.ini](https://github.com/synman/Grbl_Esp32/blob/master/platformio.ini) file from...
 
 ```board_build.flash_mode = qio```
 
@@ -35,7 +35,7 @@ If there is a chance you tried to upload some firmware with a different partitio
 
 - Using a serial terminal, reformat the SPIFFS by sending **$LocalFS/Format=FORMAT pwd=admin** (only add pwd=admin if you have ENABLE_AUTHENTICATION, which is not the default)
 - Open the following URL in your web browser. **http://192.168.1.69/?forcefallback=yes** (use the address of your ESP32)
-- Load the WebUI per the instructions [here](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-the-firmware) (WebUI Section).
+- Load the WebUI per the instructions [here](https://github.com/synman/Grbl_Esp32/wiki/Compiling-the-firmware) (WebUI Section).
 
 ### My gcode sender for Grbl does not appear to connect.
 
@@ -49,7 +49,7 @@ There are other ways for the sender to see that Grbl is connected. The most comm
 
 Make sure you are using the correct machine definition file. All of the input and output pins are configured by that file. The default one has no pins mapped and just acts like a simulator. This is the safest machine definition file, because it is harder to damage the i/o pins. During bootup, the name of the machine definition file you are using is typically sent to the USB/serial port.
 
-There is more information about the machine definition files [this wiki page.](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-the-firmware)
+There is more information about the machine definition files [this wiki page.](https://github.com/synman/Grbl_Esp32/wiki/Compiling-the-firmware)
 
 ### Motor Moves Erratically
 
@@ -57,11 +57,11 @@ Check the wiring. If a motor stutters, moves in random directions or is very wea
 
 ### My Trinamic SPI or UART driven stepper motors have low power (TMC2130, TMC5160, TMC2209, etc)
 
-The motor current for these is set via firmware. Many have pots for setting current, but they are not used in SPI or UART mode. You need to set the run and hold current like this **$X/Current/Run=1.2** and **$X/Current/Hold=0.6**. X is the drive letter and the number is the current in amps you want. The defaults for these are quite low. See the [settings page](https://github.com/bdring/Grbl_Esp32/wiki/Settings) for more details on how settings work.
+The motor current for these is set via firmware. Many have pots for setting current, but they are not used in SPI or UART mode. You need to set the run and hold current like this **$X/Current/Run=1.2** and **$X/Current/Hold=0.6**. X is the drive letter and the number is the current in amps you want. The defaults for these are quite low. See the [settings page](https://github.com/synman/Grbl_Esp32/wiki/Settings) for more details on how settings work.
 
 ### I have external stepper drivers and I appear to be losing steps
 
-Those drivers often use opto isolation and require special step pulse timing. [See this page for some suggestions](https://github.com/bdring/Grbl_Esp32/wiki/External-Stepper-Drivers).
+Those drivers often use opto isolation and require special step pulse timing. [See this page for some suggestions](https://github.com/synman/Grbl_Esp32/wiki/External-Stepper-Drivers).
 
 ### Spindle does not turn on.
 
@@ -90,7 +90,7 @@ Here is an example response to $#
 
  If your range of motion is 0, 100 in X, you can only move from -4.000 to 96.000 in G54 without getting a soft limit alarm.
 
-The range of motion for each axis is shown in the [boot messages](https://github.com/bdring/Grbl_Esp32/wiki/Requesting-Help#boot-messages). There is a [good video](https://www.youtube.com/watch?v=fGtbkVJBXyE) on coordinate systems here.
+The range of motion for each axis is shown in the [boot messages](https://github.com/synman/Grbl_Esp32/wiki/Requesting-Help#boot-messages). There is a [good video](https://www.youtube.com/watch?v=fGtbkVJBXyE) on coordinate systems here.
 
 ### Submitting Bug Information
 

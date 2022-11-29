@@ -4,7 +4,7 @@
 
 Install the ESP32 libraries from the boards manager in the Arduino IDE. Select version 1.0.3. Recent changes in 1.0.4 and above have bugs that prevent proper use in Grbl_ESP32.
 
-**Note:** If you are using a machine definition that includes files from the **Custom** folder. You must compile using [PlatformIO](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-with-PlatformIO).
+**Note:** If you are using a machine definition that includes files from the **Custom** folder. You must compile using [PlatformIO](https://github.com/synman/Grbl_Esp32/wiki/Compiling-with-PlatformIO).
 
 You must select the **Minimal SPIFFS (1.9MB APP with OTA/190KB SPIFFS)** partition scheme under the Tools...Partition Scheme... menus, otherwise the firmware will not fit.
 
@@ -14,11 +14,11 @@ Use these settings
 
 ### Get the Source Files
 
-Download the [main branch](https://github.com/bdring/Grbl_Esp32) as a zip file or with Git (preferred). Do not alter the folder structure at all. The files must be in the proper folders. 
+Download the [main branch](https://github.com/synman/Grbl_Esp32) as a zip file or with Git (preferred). Do not alter the folder structure at all. The files must be in the proper folders. 
 
 ### <a name="libraries">Copy Libraries 
 
-</a>Some libraries must be added to the Arduino IDE. Copy the folders in the [Libraries](https://github.com/bdring/Grbl_Esp32/tree/main/libraries) folder to the libraries folder in your Arduino folder on your computer. Typically some folder like "...\Documents\Arduino\libraries" (Windows computer).
+</a>Some libraries must be added to the Arduino IDE. Copy the folders in the [Libraries](https://github.com/synman/Grbl_Esp32/tree/main/libraries) folder to the libraries folder in your Arduino folder on your computer. Typically some folder like "...\Documents\Arduino\libraries" (Windows computer).
 
 **Note:** Even if you are compiling a branch, it is best to copy the libraries from the main branch. The main branch is updated frequently to track changes in the latest Espressif Arduino Core.
 
@@ -32,7 +32,7 @@ _Historical note: Older revisions of Grbl_ESP32 used a single "cpu_map.h" file t
 
 The default setup is a test drive mode, selected by the line **#include "Machines/test_drive.h"** in Machine.h. It creates a virtual 3-axis machine that you can safely play with on an ESP32 dev module by itself or attached to any hardware. It does not actually change the state of any pins, so it is safe to use without worrying about floating input pins or shorted output pins.
 
-To use with actual hardware, you must use one of the existing machine definition file in the Machines/ subdirectory, or create your own. For example the [Grbl_ESP32 Development Board](https://www.tindie.com/products/33366583/grbl_esp32-cnc-development-board-v41/) uses the file **Machines/3axis_v4.h**. If your hardware does not match one of the predefined machines, you can make your own file, perhaps using one of the predefined ones as a starting point. See [this wiki page](https://github.com/bdring/Grbl_Esp32/wiki/Setting-Up-the-I-O-Pins). In Machine.h, #include your file instead of Machines/test_drive.h.
+To use with actual hardware, you must use one of the existing machine definition file in the Machines/ subdirectory, or create your own. For example the [Grbl_ESP32 Development Board](https://www.tindie.com/products/33366583/grbl_esp32-cnc-development-board-v41/) uses the file **Machines/3axis_v4.h**. If your hardware does not match one of the predefined machines, you can make your own file, perhaps using one of the predefined ones as a starting point. See [this wiki page](https://github.com/synman/Grbl_Esp32/wiki/Setting-Up-the-I-O-Pins). In Machine.h, #include your file instead of Machines/test_drive.h.
 
 **Important:** Some shields have revisions levels that use different pins. There are separate machine definition files for the different revisions. Make sure that you use the right one.
 
@@ -93,9 +93,9 @@ You can control the Grbl_Esp32 firmware either from the serial interface - the s
 
 In the serial case, you can use the Arduino Serial Monitor - or any terminal emulator program - to send Grbl and GCode commands that you type directly.  That is useful for initial checkout, Grbl configuration, and exploration when you want to keep things simple.  For example, you can type "$$" in the command input line at the top of the Arduino Serial Monitor window, then hit the Send button, and Grbl will display a list of its configuration settings.  "?" <Send> will make Grbl show a status report. You can send simple GCode commands like "G0 X10" to move to specific coordinates, for basic motor testing.
 
-The serial interface can also be used with any "GCode Sender" program, such as [those listed here](https://github.com/bdring/Grbl_Esp32/wiki/Controlling-Grbl_ESP32).  In this situation, Grbl_Esp32 behaves just like Grbl running on an AVR, except that you might need to [reset manually](https://github.com/bdring/Grbl_Esp32/wiki/FAQ#my-gcode-sender-for-grbl-does-not-appear-to-connect)
+The serial interface can also be used with any "GCode Sender" program, such as [those listed here](https://github.com/synman/Grbl_Esp32/wiki/Controlling-Grbl_ESP32).  In this situation, Grbl_Esp32 behaves just like Grbl running on an AVR, except that you might need to [reset manually](https://github.com/synman/Grbl_Esp32/wiki/FAQ#my-gcode-sender-for-grbl-does-not-appear-to-connect)
 
-Instead of using the serial interface and a GCode sender program, you can control Grbl_Esp32 directly over WiFi, using a web browser on any computer on the same network.  This is a powerful feature that can lower the overall system cost, improve performance, and eliminate a number of common shortcomings of serial GCode senders.  To get started with this **WebUI** feature, refer to [ESP3D Web UI for Grbl_ESP32](https://github.com/bdring/Grbl_Esp32/wiki/ESP3D-Web-UI-for-Grbl_ESP32)
+Instead of using the serial interface and a GCode sender program, you can control Grbl_Esp32 directly over WiFi, using a web browser on any computer on the same network.  This is a powerful feature that can lower the overall system cost, improve performance, and eliminate a number of common shortcomings of serial GCode senders.  To get started with this **WebUI** feature, refer to [ESP3D Web UI for Grbl_ESP32](https://github.com/synman/Grbl_Esp32/wiki/ESP3D-Web-UI-for-Grbl_ESP32)
 
 
 ## Other Firmware Upload Errors
@@ -112,5 +112,5 @@ After you have programmed the board once with Grbl_ESP32, it is possible to uplo
 
 ### Troubleshooting Problems
 
-- **fatal error: TMCStepper.h: No such file or directory** You did not install the TMCStepper library properly. [See this](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-with-Arduino-IDE/_edit#copy-libraries)
-- **fatal error: WebSocketsServer.h: No such file or directory** You did not copy the library folder properly. [See this](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-with-Arduino-IDE/_edit#copy-libraries)
+- **fatal error: TMCStepper.h: No such file or directory** You did not install the TMCStepper library properly. [See this](https://github.com/synman/Grbl_Esp32/wiki/Compiling-with-Arduino-IDE/_edit#copy-libraries)
+- **fatal error: WebSocketsServer.h: No such file or directory** You did not copy the library folder properly. [See this](https://github.com/synman/Grbl_Esp32/wiki/Compiling-with-Arduino-IDE/_edit#copy-libraries)

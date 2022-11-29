@@ -11,7 +11,7 @@ These are development boards users have used.
 * NodeMCU-32S
 * DOIT ESP32 DEVKIT 
 
-There are a lot of different devkit versions. Some are suitable for Grbl_Esp32; others aren't. Read [ESP32 DevKit Versions](https://github.com/bdring/Grbl_Esp32/wiki/ESP32-DevKit-Versions) for guidance.
+There are a lot of different devkit versions. Some are suitable for Grbl_Esp32; others aren't. Read [ESP32 DevKit Versions](https://github.com/synman/Grbl_Esp32/wiki/ESP32-DevKit-Versions) for guidance.
 
 ***
 
@@ -51,13 +51,13 @@ There are a lot of different devkit versions. Some are suitable for Grbl_Esp32; 
 
 ## MPCNC Controller (open source)
 
-* [Github Repo](https://github.com/bdring/Grbl_ESP32_MPCNC_Controller)
+* [Github Repo](https://github.com/synman/Grbl_ESP32_MPCNC_Controller)
 
-<img src="https://github.com/bdring/Grbl_ESP32_MPCNC_Controller/blob/master/images/v1p2p1_pcba.jpg" width="500">
+<img src="https://github.com/synman/Grbl_ESP32_MPCNC_Controller/blob/master/images/v1p2p1_pcba.jpg" width="500">
 
 ## 2 Axis Trinamic Driver Pen/Laser Controller.
 
-* [Github Repo](https://github.com/bdring/Grbl_ESP32_TMC2130_Plotter_Controller)
+* [Github Repo](https://github.com/synman/Grbl_ESP32_TMC2130_Plotter_Controller)
 
 <img src="http://www.buildlog.net/blog/wp-content/uploads/2020/03/20200321_144747.jpg" width="500">
 

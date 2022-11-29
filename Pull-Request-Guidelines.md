@@ -23,7 +23,7 @@ If files need to be renamed from standard grbl file names due to conflicts with 
 
 ### Code Style
 
-[See this doc for our coding style](https://github.com/bdring/Grbl_Esp32/blob/main/CodingStyle.md)
+[See this doc for our coding style](https://github.com/synman/Grbl_Esp32/blob/main/CodingStyle.md)
 
 ### Important Code Guidelines.
 

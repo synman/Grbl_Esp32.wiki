@@ -83,7 +83,7 @@ You could also wire the + sides together and connect that to +5V on the controll
 
 ### Troubleshooting
 
-- **Erratic or missed steps** This is often due to the step timing. These drivers often need longer pulse lengths to be reliably detected. Try lengthening the pulses. See [settings section](https://github.com/bdring/Grbl_Esp32/wiki/External-Stepper-Drivers/_edit#settings) above.
+- **Erratic or missed steps** This is often due to the step timing. These drivers often need longer pulse lengths to be reliably detected. Try lengthening the pulses. See [settings section](https://github.com/synman/Grbl_Esp32/wiki/External-Stepper-Drivers/_edit#settings) above.
 
 
 

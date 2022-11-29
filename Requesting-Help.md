@@ -2,7 +2,7 @@ When you request help via Github issues or Discord we would like you to provide 
 
 ### Version
 
-Please note the version of the firmware you are using. We only support the latest version. The latest version can be found at the top of the [Grbl.h file](https://github.com/bdring/Grbl_Esp32/blob/main/Grbl_Esp32/src/Grbl.h#L23). You version is listed at the top of your boot messages.
+Please note the version of the firmware you are using. We only support the latest version. The latest version can be found at the top of the [Grbl.h file](https://github.com/synman/Grbl_Esp32/blob/main/Grbl_Esp32/src/Grbl.h#L23). You version is listed at the top of your boot messages.
 
 ### Controller Type
 
@@ -10,7 +10,7 @@ What controller hardware are you using? If it is a custom designed controller, p
 
 ### Boot Messages
 
-When Grbl_ESP32 boots, it sends out a bunch of messages that describe the firmware version, machine definition and options used. This is very helpful for someone trying to help you with your problem. The boot messages are sent to the the [USB/Serial](https://github.com/bdring/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage) port when Grbl_ESP32 starts up. You cannot use the WebUI or other interfaces, because the boot process will be complete before you would be able to connect. Use the Arduino IDE Serial monitor or your favorite serial terminal to view these messages. You can click the reset button on the ESP32 module (preferred) or send **$System/Control=Restart** via the serial monitor to force a reset. It will look something like this. Please do not include any other text besides the [MSG .....] lines.
+When Grbl_ESP32 boots, it sends out a bunch of messages that describe the firmware version, machine definition and options used. This is very helpful for someone trying to help you with your problem. The boot messages are sent to the the [USB/Serial](https://github.com/synman/Grbl_Esp32/wiki/Serial-Port-Setup-and-Usage) port when Grbl_ESP32 starts up. You cannot use the WebUI or other interfaces, because the boot process will be complete before you would be able to connect. Use the Arduino IDE Serial monitor or your favorite serial terminal to view these messages. You can click the reset button on the ESP32 module (preferred) or send **$System/Control=Restart** via the serial monitor to force a reset. It will look something like this. Please do not include any other text besides the [MSG .....] lines.
 
 ```
 [MSG:Grbl_ESP32 Ver 1.2a Date 20200710]

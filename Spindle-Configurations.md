@@ -33,7 +33,7 @@ Define each spindle in its own section. You can assign each spindle a tool numbe
 |                    |                                                              |                                               |
 |                    |                                                              |                                               |
 |                    |                                                              |                                               |
-| speeds:            | [See this page](https://github.com/bdring/Grbl_Esp32/wiki/Spindle-Speed-Mapping)                                            | Optional, default depends on spindle type.    |
+| speeds:            | [See this page](https://github.com/synman/Grbl_Esp32/wiki/Spindle-Speed-Mapping)                                            | Optional, default depends on spindle type.    |
 | tool:              |                                                              | Optional if you only have one spindle defined |
 
 

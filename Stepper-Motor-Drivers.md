@@ -21,7 +21,7 @@ Here are a few common StepStick style drivers
 - Allegro A4988 - I like these for small motors like NEMA14. They tend to run better than some others at very low currents.
 - TI DRV8825 - This have a high power level, but tend to be noisy, even when the motor is not running.
 - Some Trinamic Drivers (in stand alone mode) - These are known for their very low noise level.
-- S109 (Toshiba 7S109) - This has a 5V output that could damage the ESP32. [See this issue on Github.](https://github.com/bdring/Grbl_Esp32/issues/350)
+- S109 (Toshiba 7S109) - This has a 5V output that could damage the ESP32. [See this issue on Github.](https://github.com/synman/Grbl_Esp32/issues/350)
 
 ![](http://www.buildlog.net/blog/wp-content/uploads/2019/03/drivers.png)
 
@@ -29,7 +29,7 @@ Here are a few common StepStick style drivers
 
 Many Trinamic drivers have so many adjustments that a pot and a few jumpers are not sufficient. They use an SPI communications bus to make the adjustments. The firmware must set these values. many of the common things to be changed can be adjusted via the $$ settings.
 
-The drivers can use individual CS (Chip Select) circuits or they daisy chain a single CS circuit for all drivers. There is a [full wiki page on the use of these drivers.](https://github.com/bdring/Grbl_Esp32/wiki/Trinamic-Driver-Usage)
+The drivers can use individual CS (Chip Select) circuits or they daisy chain a single CS circuit for all drivers. There is a [full wiki page on the use of these drivers.](https://github.com/synman/Grbl_Esp32/wiki/Trinamic-Driver-Usage)
 
 ### Trinamic (UART Controlled Drivers)
 

@@ -2,9 +2,9 @@
 
 ## Overview
 
-All commands can be in the [$ format](https://github.com/bdring/Grbl_Esp32/wiki/Settings) like **$SD/List** or the older **[ESP...]** format, like **[ESP210]**. The $ format is detailed on this page. You can get a list of all $ commands by sending **$Cmd**. The [ESP...] format is [described in this document](https://www.arduino.cc/en/Reference/SD). 
+All commands can be in the [$ format](https://github.com/synman/Grbl_Esp32/wiki/Settings) like **$SD/List** or the older **[ESP...]** format, like **[ESP210]**. The $ format is detailed on this page. You can get a list of all $ commands by sending **$Cmd**. The [ESP...] format is [described in this document](https://www.arduino.cc/en/Reference/SD). 
 
-Note: If you have [authentication](https://github.com/bdring/Grbl_Esp32/wiki/Settings#authentication) enabled (which is not the default), you will need to supply a password for some of the commands. Example **$SD/List pwd=admin**  (this assumes you are using the default password of "admin")
+Note: If you have [authentication](https://github.com/synman/Grbl_Esp32/wiki/Settings#authentication) enabled (which is not the default), you will need to supply a password for some of the commands. Example **$SD/List pwd=admin**  (this assumes you are using the default password of "admin")
 
 ## Commands
 
